@@ -1,5 +1,26 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T06:48:03Z",
-  "plugins": []
+  "updatedAt": "2026-12-20T08:10:40Z",
+  "plugins": [
+    {
+      "id": "gemini-bridge",
+      "name": "Gemini Bridge 后端",
+      "version": "0.1.0",
+      "summary": "",
+      "author": "kong-shou",
+      "category": "system",
+      "abiVersion": 1,
+      "minAppVersion": "0.1.0",
+      "requirements": [],
+      "permissions": [],
+      "files": [
+        {
+          "path": "gemini_bridge.dll",
+          "url": "https://kong-shou.github.io/wintoolbox-store/pkg/gemini-bridge/0.1.0/gemini_bridge.dll",
+          "sha256": "aefa137a796aa78089f865332a1ef6fe0ae5d13739dc2099f3c770ad1f3e6aef",
+          "size": 546304
+        }
+      ]
+    }
+  ]
 }
