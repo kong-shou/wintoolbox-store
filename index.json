@@ -1,5 +1,26 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T06:48:03Z",
-  "plugins": []
+  "updatedAt": "2026-12-20T07:24:40Z",
+  "plugins": [
+    {
+      "id": "upload-smoke",
+      "name": "上传冒烟测试",
+      "version": "0.0.1",
+      "summary": "",
+      "author": "kong-shou",
+      "category": "other",
+      "abiVersion": 1,
+      "minAppVersion": "0.1.0",
+      "requirements": [],
+      "permissions": [],
+      "files": [
+        {
+          "path": "upload_smoke.dll",
+          "url": "https://kong-shou.github.io/wintoolbox-store/pkg/upload-smoke/0.0.1/upload_smoke.dll",
+          "sha256": "20c089715db0a39b846d3012f9933386d463ce23ab8d007dce2e79e6d2be1d40",
+          "size": 286208
+        }
+      ]
+    }
+  ]
 }
