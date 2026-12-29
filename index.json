@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T17:59:59Z",
+  "updatedAt": "2026-12-29T18:32:13Z",
   "plugins": [
     {
       "id": "gemini-bridge",
@@ -39,6 +39,26 @@
           "url": "https://kong-shou.github.io/wintoolbox-store/pkg/perf-panel/0.1.0/perf_panel.dll",
           "sha256": "3b4e54b55b9396a6794c1afb97ecc9d7a369749deb6f9be14305ad20877da73f",
           "size": 1021440
+        }
+      ]
+    },
+    {
+      "id": "net-panel",
+      "name": "家庭网络中控",
+      "version": "0.1.0",
+      "summary": "",
+      "author": "kong-shou",
+      "category": "system",
+      "abiVersion": 1,
+      "minAppVersion": "0.1.0",
+      "requirements": [],
+      "permissions": [],
+      "files": [
+        {
+          "path": "net_panel.dll",
+          "url": "https://kong-shou.github.io/wintoolbox-store/pkg/net-panel/0.1.0/net_panel.dll",
+          "sha256": "b4c89ef86ebb242f9339e92bbd8ce4b7be8f5e6024899407cc6b1d91678b5747",
+          "size": 1925632
         }
       ]
     }
